@@ -1,0 +1,51 @@
+# -------------------------
+# Python cache
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual environments
+# -------------------------
+venv/
+.env/
+env/
+
+# -------------------------
+# YOLO / Model Weights
+# -------------------------
+*.pt
+*.pth
+*.onnx
+
+# -------------------------
+# Alert screenshots
+# -------------------------
+alerts/screenshots/*
+
+# keep folder structure
+!alerts/screenshots/.gitkeep
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# IDE
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+
+# -------------------------
+# PyWhatKit database (if used)
+PyWhatKit_DB.txt
